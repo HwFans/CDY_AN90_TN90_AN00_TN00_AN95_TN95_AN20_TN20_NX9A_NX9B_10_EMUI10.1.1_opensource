@@ -1,0 +1,12 @@
+menuconfig PLATFORM_HI6290
+	tristate "PLATFORM_HI6290"
+	default n
+	help
+	  Say yes here to support npu hi6290 platform adapt
+
+config DENVER_SUPPORT
+	bool "DENVER support"
+	depends on PLATFORM_HI6290
+	default n
+	help
+	  Say yes here to support denver
